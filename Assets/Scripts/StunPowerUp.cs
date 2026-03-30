@@ -9,6 +9,7 @@ public class StunPowerUp : MonoBehaviour
     {
         if (other.CompareTag("Player"))
         {
+            Debug.Log("Stun Activated!");
             StartCoroutine(StunEnemies());
             Destroy(gameObject);
         }

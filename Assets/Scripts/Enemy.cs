@@ -11,14 +11,9 @@ public class Enemy : MonoBehaviour
     private void Awake()
     {
         rb = GetComponent<Rigidbody>();
-        player =  GameObject.Find("Player");
-    }
-    void Start()
-    {
-
+        player = GameObject.Find("Player");
     }
 
-    // Update is called once per frame
     void Update()
     {
         if (isStunned) return;
